@@ -1,0 +1,5 @@
+.git
+target
+node_modules
+resources/public/js/compiled
+resources/public/css
